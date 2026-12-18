@@ -38,7 +38,6 @@ console.log(isPalindrome("malayalam"));
 function repeatingWordsCount(sentence) {
     let uniqueWords = new Set(sentence.split(" "))
     return sentence.split(" ").length - Array.from(uniqueWords).length
-
 }
 
 let uniqueWords = "Once upon a time there was a bear in the jungle the end"
@@ -235,14 +234,12 @@ for (let i = 0; i <= 5; i++) {
 
 
 function isPrime(n) {
-    if (n === 1 || n === 0) return false
+    if (n <= 1 ) return false
     else if (n === 2) return true
-    else if (n < 0) return false
 
     for (let i = 2; i < n; i++) {
         if (n % i === 0) return false
     }
-
     return true
 }
 

@@ -185,12 +185,22 @@ console.log(toDoList);
 
 
 
+function canYouSpotTheProblem() {
+    // "use strict";
+    for (counteR = 0; counteR <10; counteR++) {
+        console.log(counteR);
+    }
+}
+
+canYouSpotTheProblem()
+console.log("counteR", counteR);
 
 
+function test(label, body) {
+    if (!body()) console.log(`Failed: ${label}`);
+}
 
-
-
-
-
-
+test("convert Latin text to uppercase", () => {
+return "hello".toUpperCase() == "HELLO";
+});
 

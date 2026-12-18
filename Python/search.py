@@ -1,5 +1,7 @@
 import random
 import time
+
+
 # Problem: Binary "search"
 def guess_with_binary(n: int) -> tuple[int, int]:
     """
@@ -28,6 +30,7 @@ def guess_with_binary(n: int) -> tuple[int, int]:
     end_time = time.time()
     print("Total time: ", end_time - start_time)
     return num, count
+
 
 print(guess_with_binary(100000000000000))
 

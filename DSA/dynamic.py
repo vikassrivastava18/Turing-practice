@@ -1,4 +1,5 @@
 memo = {1: 1, 2: 1}
+
 def fibonacci_updated(n):
     global memo
     # Base case
@@ -175,7 +176,6 @@ def possible_coins_set(coins: list[int], sum: int, memo=None) -> int:
 print("Possible count:: ",possible_coins_set([1,4,5], 7))
 
         
-
 def maze_count(mz: tuple, start: tuple,  memo=None) -> int:
     """
     mz: tuple (height and width of maze)

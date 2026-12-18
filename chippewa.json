@@ -1,0 +1,578 @@
+{
+    "book_name": "Blueprint-Reading-1738279460",
+    "chapters": [
+        {
+            "1. Different Drawings & Prints": [
+                {
+                    "1.1 Introduction": "Have you ever considered the steps that go into making the everyday products on which we rely? Inmanufacturing any part, a drawing is crucial; this can vary from simple objects like a paper clip, which might need just a handful of drawings, to complex products such as computers or cars that require thousands of drawings for their creation. The details of a person’s design are communicated through the use of drawings and prints. This chapter will introduce the manufacturing process and the use of drawings and prints within the manufacturing process. "
+                },
+                {
+                    "1.2 The Manufacturing Process": "1. Different Drawings & Prints  1.1 Introduction  Learning Objectives  \u2022  Explain the difference between drawings and prints "
+                },
+                {
+                    "1.3 Design Phase": "1.3 Design Phase  After identifying the need or intent to develop a product, a specialized design team is assembled. This team  typically comprises designers and engineers responsible for generating the essential documentation to achieve  the design objectives. Additionally, machinists and inspectors are included to ensure that the design can be  produced efficiently. This critical stage, the design phase, involves creating all necessary documents required "
+                },
+                {
+                    "1.4 Three-Dimensional Models": "1.3 Design Phase  After identifying the need or intent to develop a product, a specialized design team is assembled. This team  typically comprises designers and engineers responsible for generating the essential documentation to achieve  the design objectives. Additionally, machinists and inspectors are included to ensure that the design can be  produced efficiently. This critical stage, the design phase, involves creating all necessary documents required "
+                },
+                {
+                    "1.5 Drawings": "1.5 Drawings  The creation of detail and assembly drawings represents a crucial stage in the design process. Detail drawings  are two-dimensional drawings that provide comprehensive information necessary to manufacture each part.  These drawings not only provide dimensions that outline the shape and size of the part but also detail other  important features. Additionally, drawings convey essential specifications such as material types, allowable size "
+                },
+                {
+                    "1.6 Prints": "1.5 Drawings  The creation of detail and assembly drawings represents a crucial stage in the design process. Detail drawings  are two-dimensional drawings that provide comprehensive information necessary to manufacture each part.  These drawings not only provide dimensions that outline the shape and size of the part but also detail other  important features. Additionally, drawings convey essential specifications such as material types, allowable size "
+                },
+                {
+                    "1.7 Blueprint": "1.5 Drawings  The creation of detail and assembly drawings represents a crucial stage in the design process. Detail drawings  are two-dimensional drawings that provide comprehensive information necessary to manufacture each part.  These drawings not only provide dimensions that outline the shape and size of the part but also detail other  important features. Additionally, drawings convey essential specifications such as material types, allowable size "
+                },
+                {
+                    "Learning Activities": "Figure 1-5. A traditional \u201cblueprint\u201d with white lines over a blue background  Learning Activities  Exercise 1.8  An interactive H5P element has been excluded from this version of the text. You can view it  online here: "
+                }
+            ]
+        },
+        {
+            "2. Views of an Object": [
+                {
+                    "2.1 Introduction": "2. Views of an Object  2.1 Introduction  Learning Objectives  \u2022  Identify the primary views of an object "
+                },
+                {
+                    "2.2 Multi-view Drawings": "2.2 Multi-view Drawings  Multi-view drawings are an essential component of print reading. They provide print readers with a  comprehensive visual representation of an object from different perspectives, aiding in effective  communication, accurate manufacturing, assembly, quality control, and maintenance processes. By mastering  the interpretation of multi-view drawings, print readers can enhance their understanding of complex objects "
+                },
+                {
+                    "2.3 Pictorial Drawings vs. Orthographic Projection Drawings": "Quality Control  Multi-view drawings serve as a reference for quality control inspections. Print readers compare the actual object  or part against the drawing to verify if it meets the specified dimensions, tolerances, and other requirements.  This ensures that the final product aligns with the design intent and meets the desired quality standards.  Oftentimes, the drawing is considered a contract between a customer and the manufacturer. Ensuring the part "
+                },
+                {
+                    "2.4 Pictorial Drawings": "2.4 Pictorial Drawings  Pictorial drawings, also known as pictorial views or pictorials, are drawings that aim to represent an object in a  visually realistic and intuitive manner. These drawings provide a more artistic and subjective representation of  the object, emphasizing its appearance and overall shape. Pictorial drawings are often used to convey the visual  impact and aesthetic qualities of an object. "
+                },
+                {
+                    "2.5 Orthographic Projection Drawings": "2.4 Pictorial Drawings  Pictorial drawings, also known as pictorial views or pictorials, are drawings that aim to represent an object in a  visually realistic and intuitive manner. These drawings provide a more artistic and subjective representation of  the object, emphasizing its appearance and overall shape. Pictorial drawings are often used to convey the visual  impact and aesthetic qualities of an object. "
+                },
+                {
+                    "2.6 Orthographic View Placement": "Summary  Unlike pictorial drawings, orthographic projection drawings prioritize accuracy and technical information over  visual aesthetics. They are commonly used in engineering, architecture, and manufacturing industries for  design, communication, manufacturing, assembly, and quality control purposes.  The main difference between pictorial drawings and orthographic projection drawings lies in their purpose "
+                },
+                {
+                    "2.7 Names of the Views": "Figure 2-15. Part placed inside a clear box with views projected onto  the six surfaces  \u00a0 Figure 2-16. Six principal view placement of Figure 2-15 as they would appear on a part drawing  2.7 Names of the Views "
+                },
+                {
+                    "2.8 Height, Width, and Depth": "Figure 2-18. Rectangular block in a three-view drawing as compared to Figure 2-17 view orientation  2.8 Height, Width, and Depth  The common terminology used when referring to an object\u2019s overall size is height, width, and depth. It is  important to use these standard terms correctly when referring to a part\u2019s size (see Figure 2-19). Because  the three-dimensional parts are projected to a two-dimensional view, only two of these three values may be "
+                },
+                {
+                    "2.9 Projection Views": "Figure 2-19. Part drawing identifying the placement of the height, width, and depth values  View a supplementary YouTube video on height, length/width, and depth dimensions on  blueprints  2.9 Projection Views  When vertical and horizontal viewing planes intersect each other, four separate quadrants are created: first, "
+                },
+                {
+                    "2.10 Third-Angle Projection": "2.10 Third-Angle Projection  The layouts of the views we\u2019ve explored so far have been presented using third-angle projection. This method  of creating multi-view drawings has been the standard in North America since the early 1900s. Third-angle  projection was adopted because it offers a more intuitive way to arrange views within a drawing. Just like an  unfolded box, you\u2019ll see the top view directly above the front view and the right view positioned to its right, "
+                },
+                {
+                    "2.11 First-Angle Projection": "2.10 Third-Angle Projection  The layouts of the views we\u2019ve explored so far have been presented using third-angle projection. This method  of creating multi-view drawings has been the standard in North America since the early 1900s. Third-angle  projection was adopted because it offers a more intuitive way to arrange views within a drawing. Just like an  unfolded box, you\u2019ll see the top view directly above the front view and the right view positioned to its right, "
+                },
+                {
+                    "Learning Activities": "Learning Activities  View Identification Quiz  An interactive H5P element has been excluded from this version of the text. You can view it  online here:  https://wtcs.pressbooks.pub/blueprintreading/?p=253#h5p-44 "
+                }
+            ]
+        },
+        {
+            "3. Types of Lines Found on Prints": [
+                {
+                    "3.1 Introduction": "3. Types of Lines Found on Prints  3.1 Introduction  Learning Objectives  \u2022  Identify various lines used on prints "
+                },
+                {
+                    "3.2 Alphabet of Lines": "3.2 Alphabet of Lines  VISIBLE LINE  Visible lines, often called object lines, are essential for highlighting every edge and intersection of an object  in the view. These thick, continuous lines are designed to stand out clearly on any print. See Figure 3-1 for a  representation of visible lines. "
+                },
+                {
+                    "3.3 Precedence of Lines": "Figure 3-17. Chain line used to indicate special treatment for a portion of  the part  3.3 Precedence of Lines  In numerous illustrations, it is common for the lines of a component to coincide in a particular drawing view.  The guidelines that govern these situations are referred to as the precedence of lines, which dictate which line "
+                },
+                {
+                    "Learning Activities": "Learning Activities  Line Quiz 1  An interactive H5P element has been excluded from this version of the text. You can view it  online here:  https://wtcs.pressbooks.pub/blueprintreading/?p=52#h5p-18 "
+                }
+            ]
+        },
+        {
+            "4. Objects in Different Views": [
+                {
+                    "4.1 Introduction": "4. Objects in Different Views  4.1 Introduction  Learning Objectives  \u2022  Identify correct views for objects "
+                },
+                {
+                    "4.2 View Identification": "4. Objects in Different Views  4.1 Introduction  Learning Objectives  \u2022  Identify correct views for objects "
+                },
+                {
+                    "4.3 Sketching Orthographic Views": "relationships between different features of the part. Mastering both isometric and orthographic views allows for  a comprehensive understanding of blueprints, ensuring precise and effective communication of design intent.  Complete the exercises below to enhance your skill in imagining the physical forms of each section as you  complete the missing views. Apply what you\u2019ve learned about projection views, along with visible and hidden  lines. "
+                },
+                {
+                    "4.4 Sketching Isometric Views": "Orthographic Sketch 6  4.4 Sketching Isometric Views  While an orthographic sketch can help communicate an object\u2019s details and dimensions, an isometric drawing  provides a clear and comprehensive way to visualize a three-dimensional object on a two-dimensional surface.  The ability to represent an object three-dimensionally by creating an isometric sketch from orthographic views "
+                },
+                {
+                    "Learning Activities": "One or more interactive elements has been excluded from this version of the text. You can view them  online here: https://wtcs.pressbooks.pub/blueprintreading/?p=87#oembed-2  Learning Activities  Isometric Sketching Exercise  Using your own grid paper, complete the missing isometric views below, using grid lines as a guide. Some "
+                }
+            ]
+        },
+        {
+            "5. Dimensioning Systems": [
+                {
+                    "5.1 Introduction": "5. Dimensioning Systems  5.1 Introduction  Learning Objectives  \u2022  Describe methods of dimensioning drawings "
+                },
+                {
+                    "5.2 Dimensioning Techniques": "5.2 Dimensioning Techniques  When we start to explore drawing dimensions, it is essential to grasp some fundamental dimensioning rules  and best practices that drafters should follow. Having a basic understanding of these practices will help you  gain a better understanding of the drafter\u2019s intentions and will assist you in locating the required sizes.  In any detailed drawing, all required dimensions that fully define the part must be present. The printed design "
+                },
+                {
+                    "5.3 Dimension Units": "coordinate illustrations, as well as a typical milling machine application, the horizontal line is referred to as the  X-axis, and the vertical, as shown two-dimensionally, is referred to as the Y-axis. All X values to the right of the  origin are positive; the left values are negative. All Y values above the origin are positive, and values below the  origin will be negative. Each coordinate location is identified by its X location first and then its Y location (X, Y).  The four points in Figure 5-7 are marked and labeled with their coordinates: (2, 3) in green, (\u22123, 1) in red, (\u22121.5, "
+                },
+                {
+                    "Learning Activities": "Figure 5-11. Dual dimensioning displays two units of measurement for each value  Learning Activities  Exercise 5.2-1  An interactive H5P element has been excluded from this version of the text. You can view it  online here: "
+                }
+            ]
+        },
+        {
+            "6. Print Dimensions": [
+                {
+                    "6.1 Introduction": "6. Print Dimensions  6.1 Introduction  Learning Objectives  \u2022  Determine overall part sizes for stock selection "
+                },
+                {
+                    "6.2 Single-View Prints": "6. Print Dimensions  6.1 Introduction  Learning Objectives  \u2022  Determine overall part sizes for stock selection "
+                },
+                {
+                    "5.3 Radii and Diameter Calculations": "Figure 6-2. A circular object may only require a single-view drawing  5.3 Radii and Diameter Calculations  In many technical drawings featuring round or circular elements, you\u2019ll find that dimensions are expressed  using radius or diameter values. A radius is the distance from the center point to the outside of a circle or  partial circle. A radius measurement is indicated by an \u201cR\u201d and the numerical value. A diameter is a straight-"
+                },
+                {
+                    "6.4 Repetitive Features": "As you progress through this material, please pay close attention to which values you use for calculations. This  will ensure accuracy in your work.  6.4 Repetitive Features  Repetitive \u201cX\u201d Dimensions  When a particular feature appears multiple times on a drawing, its details may be provided just once. The "
+                },
+                {
+                    "6.5 Angular Dimensioning": "An interactive H5P element has been excluded from this version of the text. You can view it  online here:  https://wtcs.pressbooks.pub/blueprintreading/?p=186#h5p-13  6.5 Angular Dimensioning  Angular dimensioning is used to identify the angular size from a known reference. In most cases, the angle will "
+                },
+                {
+                    "6.5 Included Angles": "Figure 6-13. The information in Figure 6-12 can be used to calculate additional  dimensions  6.5 Included Angles  An included angle is the angle between two sides of a triangle or two lines that intersect at a point. It is the  angle formed by the two sides or lines when they meet at a common vertex. The included angle will be less "
+                },
+                {
+                    "6.6 Bolt Circles": "Figure 6-14 Drill point  included angle.  Figure 6-15 Countersink included angle.  In Figure 6-16 the included angles of 90 and 100 degrees are calculated from the given angles of 45 and 50  degrees. The centerline indicates the part is symmetrical, making the angle opposite the 45\u00b0 also 45\u00b0. Extending "
+                },
+                {
+                    "Learning Activities": "Figure 6-19. Bolt circle locations are dimensioned using coordinate positions  Figure 6-20. Trigonometric functions may be used to calculate coordinate  positions  Learning Activities  Exercise 6.5-1 "
+                }
+            ]
+        },
+        {
+            "7. Title Blocks": [
+                {
+                    "7.1 Introduction": "7. Title Blocks  7.1 Introduction  Learning Objectives  \u2022  Describe the information found in a title block "
+                },
+                {
+                    "7.2 Print Formats": "7. Title Blocks  7.1 Introduction  Learning Objectives  \u2022  Describe the information found in a title block "
+                },
+                {
+                    "7.3 Print Sizes": "7.3 Print Sizes  The sizes of the prints are identified by standards as well.\u00a0 Whether in digital form or physical paper, size codes  are identified by letters A through E for decimal-inch drawings or A4 through A0 for metric drawings. The print  size will depend on the space necessary to communicate the information effectively. A small, simple part may fit  on a small sheet, while a large or complex part or assembly may require more space. The initial size is a standard "
+                },
+                {
+                    "7.4 Title Block Information": "7.4 Title Block Information  The title block is the rectangular area in the lower right containing several information boxes. Some of the  information includes the company name and/or logo, drawing and part number, designer, scale, and drawing  dates. The boxes keep the project information organized and easily located. Figure 7-2 identifies common title  block features with their definitions. "
+                },
+                {
+                    "Learning Activities": "Learning Activities  Exercise 7.4-1  An interactive H5P element has been excluded from this version of the text. You can view it  online here:  https://wtcs.pressbooks.pub/blueprintreading/?p=304#h5p-22 "
+                }
+            ]
+        },
+        {
+            "8. Tolerance on Dimensions": [
+                {
+                    "8.1 Introduction": "8. Tolerance on Dimensions  8.1 Introduction  Learning Objectives  \u2022  Define tolerance terminology "
+                },
+                {
+                    "8.2 Tolerance": "8.2 Tolerance  Tolerance is the allowable variation or deviation from a specified dimension, measurement, or other  characteristic of a product or component. Because it is impossible for a part to be produced to an exact  theoretical size, providing a tolerance for the size is necessary. It defines the acceptable range within which  a part or feature can deviate from its intended design while maintaining its functionality and meeting the "
+                },
+                {
+                    "8.3 Plus/Minus Tolerance": "8.2 Tolerance  Tolerance is the allowable variation or deviation from a specified dimension, measurement, or other  characteristic of a product or component. Because it is impossible for a part to be produced to an exact  theoretical size, providing a tolerance for the size is necessary. It defines the acceptable range within which  a part or feature can deviate from its intended design while maintaining its functionality and meeting the "
+                },
+                {
+                    "8.4 Limit Dimensioning": "Figure 8-2. Unequal bilateral tolerance \u2013 value in both positive and negative  directions of different values. In this example, the dimension value may range  from +0.001 above the dimension size to -0.002 below the dimension size  When the tolerance of a dimension moves only in one direction, having a zero value in either its positive or  negative direction, this is called unilateral tolerance. In the example shown in Figure 8-3, the size tolerance may "
+                },
+                {
+                    "8.5 Unspecified Tolerances": "Single-limit dimensioning will use only one limit value, the minimum or the maximum, unlike limit  dimensioning, where a range of acceptable variation is displayed. Single-limit dimensioning specifies a single  value representing a dimension\u2019s minimum or maximum limit. The minimum limit is denoted by its  abbreviation \u201cMIN,\u201d while the maximum limit is defined by \u201cMAX.\u201d  Single-limit dimensioning is used when there is a need to control only one side of the acceptable variation for "
+                },
+                {
+                    "8.6 Material Condition": "Figure 8-6. Tolerances applied to unspecified dimensions  8.6 Material Condition  Material condition refers to the maximum or least amount of material allowed within the tolerance of a feature  size. These are referred to as Least Material Condition (LMC) and Maximum Material Condition (MMC). For  an external feature, Least Material Condition will be the smallest size allowed, and the largest size allowed "
+                },
+                {
+                    "8.7 Clearance and Interference": "Figure 8-8. Maximum Material Condition and Least Material  Condition for an internal feature example  8.7 Clearance and Interference  When creating a print, it\u2019s essential to consider the sizes and tolerances involved thoughtfully. An interference  fit occurs when a part is larger than the part it is to be fit into; this is also referred to as a press fit. A clearance fit "
+                },
+                {
+                    "8.8 Tolerance Accumulation": "Figure 8-9. Examines the dimension and tolerance scenarios to maintain an interference fit and a clearance fit with the  parts at their MMC and LMC sizes  8.8 Tolerance Accumulation  As each drawing dimension will have a tolerance assigned, it is essential not to have a feature dimensioned  more than once, making the drawing over-dimensioned. Over-dimensioning is avoided because a feature "
+                },
+                {
+                    "8.9 Reference Dimension": "Figure 8-12. Broken-chain dimensioning effects on tolerance  8.9 Reference Dimension  In these scenarios above, notice that if all four lengths and the overall length dimensions were to be included,  the tolerances would interfere with each other. If a drawing contains all these dimensions, it would create what  is referred to as an over-dimensioned drawing. However, these missing dimensions may be included without "
+                },
+                {
+                    "Learning Activities": "The reference dimension example in Figure 8-14 is included to help the reader identify the 0.85 dimension  without calculating the value. However, the tolerance that would accumulate in calculating this value from the  other dimensions will still be applied. Therefore, these reference dimensions should not be inspected, as they  do not carry tolerance values.  Figure 8-14. The reference dimension is included for the reader. No tolerance value is applied to reference dimensions "
+                }
+            ]
+        },
+        {
+            "9. Print Symbols and Notes": [
+                {
+                    "9.1 Introduction": "9. Print Symbols and Notes  9.1 Introduction  Learning Objectives  \u2022  Interpret notes commonly found on prints "
+                },
+                {
+                    "9.2 Drawing Notes": "Figure 9.1. General  note applies to the  entire drawing and is  often placed near the  title block "
+                },
+                {
+                    "9.3 Dimensioning Symbols": "Figure 9.1. General  note applies to the  entire drawing and is  often placed near the  title block "
+                },
+                {
+                    "9.4 Surface Texture": "Figure 9-10. Drawing  symbols commonly  used in engineering  drawings  9.4 Surface Texture "
+                },
+                {
+                    "9.5 Geometric Dimensioning and Tolerancing (GD&T)": "Figure 9-26. Feature  control frame, datum,  and basic dimension  example  9.5 Geometric Dimensioning and Tolerancing (GD&T) "
+                },
+                {
+                    "Learning Activities": "Figure 9-42. A  projected tolerance  zone is used to locate  a positional tolerance  above the part\u2019s "
+                }
+            ]
+        },
+        {
+            "10. Machining Details": [
+                {
+                    "10.1 Introduction": "10. Machining Details  10.1 Introduction  Learning Objectives  \u2022  Define machining terminology "
+                },
+                {
+                    "10.2 Necks": "effective design but also for ensuring clarity in communication. We\u2019ll look closer at how these features are  represented and dimensioned on drawings, as this knowledge plays a vital role in successfully interpreting  detailed drawings.  10.2 Necks  A neck is an important feature found on the outer surface of cylindrical components. It serves a vital purpose "
+                },
+                {
+                    "10.3 Grooves": "sizes may not be critical enough to warrant specific dimensions. However, please keep in mind that if the neck  is deeper than necessary, it could create a weak point within the component.  Figure 10-3. A neck may be dimensioned using a leader and note or dimension and extension lines  Necks on threaded components may be dimensioned as shown in Figure 10-4, as the diameter needs to be only  smaller than the minor diameter of the thread. "
+                },
+                {
+                    "10.4 Slotted Holes": "Figure 10-7. Dimensioned  V-groove pulley  10.4 Slotted Holes  Slots are features that often serve as a connection with another piece and are often used to provide adjustment.  Slotted holes typically have a full radius on each end and may be dimensioned in various ways. Observe the "
+                },
+                {
+                    "10.5 T-Slots": "Figure 10-7. Dimensioned  V-groove pulley  10.4 Slotted Holes  Slots are features that often serve as a connection with another piece and are often used to provide adjustment.  Slotted holes typically have a full radius on each end and may be dimensioned in various ways. Observe the "
+                },
+                {
+                    "10.6 Dovetail Slots": "Figure 10-9. T-slots are used for  clamping components  10.6 Dovetail Slots  Dovetail slots play a crucial role in machinery that requires precise and reliable movement between  components. You can often find them on milling machine tables, cross-slides, lathe cross-slides, and compound "
+                },
+                {
+                    "10.7 Keyways and Keyseats": "Figure 10-9. T-slots are used for  clamping components  10.6 Dovetail Slots  Dovetail slots play a crucial role in machinery that requires precise and reliable movement between  components. You can often find them on milling machine tables, cross-slides, lathe cross-slides, and compound "
+                },
+                {
+                    "10.8 Bosses and Pads": "Figure 10-13. The keyway is dimensioned to the diameter opposite the keyway  A keyseat is often dimensioned by the keyseat width and from the bottom of the keyseat to the opposite  diameter, as depictrd in Figure 10-14.  Figure 10-14. The keyseat is dimensioned by width and thickness from shaft diameter to keyseat  10.8 Bosses and Pads "
+                },
+                {
+                    "10.9 Thread Terms": "Figure 10-15. A boss is a raised circular feature; a pad is a non-circular raised feature  10.9 Thread Terms  A screw thread is a helical ridge wrapping around a cylindrical shape. A helical shape or helix is a shape  uniformly wrapping around a cylinder. An external thread is on the outside of a cylinder, such as the threads  on a bolt, as shown in Figure 10-16. An internal thread is a thread on the cylinder of a hole, such as in a nut or "
+                },
+                {
+                    "10.10 Thread Representation": "Figure 10-18. The pitch diameter is where the ridge and groove widths are equal  10.10 Thread Representation  Threads may appear on a drawing in a few different ways. Threads may appear as detailed, schematic, or  simplified. See these thread variations in Figure 10-19. While the schematic and simplified techniques were  most common before the use of CAD systems, they will still be found on many drawings. The detailed thread "
+                },
+                {
+                    "10.11 Thread Specifications": "10.11 Thread Specifications  The details of the thread will be identified with a leader and note. The information will commonly include the  major diameter, threads per inch, pitch for metric, thread series, and thread class. Additional information, such  as thread direction and the number of starts on a multiple-start thread, may also be included, as shown in  Figure 10-20. "
+                },
+                {
+                    "Learning Activities": "Learning Activities  Exercise 10.10-1  An interactive H5P element has been excluded from this version of the text. You can view it  online here:  https://wtcs.pressbooks.pub/blueprintreading/?p=424#h5p-29 "
+                }
+            ]
+        },
+        {
+            "11. Section Views": [
+                {
+                    "11.1 Introduction": "11. Section Views  11.1 Introduction  Learning Objectives  \u2022  Define section terminology "
+                },
+                {
+                    "11.2 Sectioning Principles": "11. Section Views  11.1 Introduction  Learning Objectives  \u2022  Define section terminology "
+                },
+                {
+                    "11.3 Full Section": "Figure 11-4. The rib on the right appears distorted, as seen from  the sectioned view  Figure 11-5. The rib on the right is rotated in the sectioned view,  showing the actual shape of the rib  11.3 Full Section "
+                },
+                {
+                    "11.4 Half-Section": "line will match the letters of the sectioned view to reduce confusion when multiple cutting-planes or viewing- planes are used on the drawing. If the sectioned view has a clear source, the identifying letters may be omitted.  Notice the hole in section B-B is not represented with hidden lines as shown in Figure 11-6. Hidden lines are  typically omitted when section views are used because the internal features will be viewed in the sectioned  view. "
+                },
+                {
+                    "11.5 Offset Section": "Figure 11-7. Half-section view \u2013 one-fourth of the part is removed, reviling one-half of the material  11.5 Offset Section  An offset section is designed with a cutting-plane line that takes a slight turn or \u201coffset\u201d to capture features that  aren\u2019t aligned in a straight path, which wouldn\u2019t be possible if only a traditional cutting plane were used. While  viewing the sectioned area, you will not notice these offsets; the section lines will still look as though the cut is "
+                },
+                {
+                    "11.6 Broken-Out Section": "Figure 11-8. Offset section \u2013 moves the cutting line to view miss-aligned features. Shown with ANSI (right) and ISO  (left) line styles  11.6 Broken-Out Section  A broken-out section is a sectional view located within an existing view, with the outline separated by a short  break line. When a single detail requires a clearer view, the broken-out removes a portion of the parts material, "
+                },
+                {
+                    "11.7 Revolved Section": "11.7 Revolved Section  A revolved section is a cross-sectional view of a single portion of a part placed directly on one of the views.  Rather than creating a separate view, a revolved section places the rotated portion within the same principal  view. A centerline will be used to indicate the rotation of the view. Break lines may be used on each end of the  section view, or the view may be placed directly over the view. Revolved sections are often used to display the "
+                },
+                {
+                    "11.8 Removed Section": "11.7 Revolved Section  A revolved section is a cross-sectional view of a single portion of a part placed directly on one of the views.  Rather than creating a separate view, a revolved section places the rotated portion within the same principal  view. A centerline will be used to indicate the rotation of the view. Break lines may be used on each end of the  section view, or the view may be placed directly over the view. Revolved sections are often used to display the "
+                },
+                {
+                    "Learning Activities": "Figure 11-12. Removed section \u2013 projected from the symmetrical portion  Learning Activities  Exercise 11.8-1  An interactive H5P element has been excluded from this version of the text. You can view it  online here: "
+                }
+            ]
+        },
+        {
+            "12. Auxiliary Views": [
+                {
+                    "12.1 Introduction": "12. Auxiliary Views  12.1 Introduction  Learning Objectives  \u2022  Identify auxiliary views "
+                },
+                {
+                    "12.2 Inclined Planes": "12. Auxiliary Views  12.1 Introduction  Learning Objectives  \u2022  Identify auxiliary views "
+                },
+                {
+                    "12.3 Curved Surface": "Figure 12-1. The inclined plane is shown as a foreshortened view  12.3 Curved Surface  Just as an inclined plane, or angled surface, will create a foreshortened view, a curved surface will create a  foreshortened surface when projected to the orthographic views as well. In Figure 12-2, notice that the radius  would not be represented in the top or right views. When a curved surface runs tangent to another surface, "
+                },
+                {
+                    "12.4 Auxiliary View": "Figure 12-2. The curved surface is shown as a foreshortened view  12.4 Auxiliary View  When the true shape of a part\u2019s surface or features cannot be shown in any of the six principal views, an auxiliary  view is necessary. An auxiliary view is a view that is not aligned with the principal views used to present an  inclined surface or feature in its true shape. An auxiliary view may be an additional view, or it may be used to "
+                },
+                {
+                    "12.5 Secondary Auxiliary Views": "Figure 12-4. The auxiliary view is aligned with a feature from which it is projected  12.5 Secondary Auxiliary Views  Surfaces that are at an angle to all of the principal planes are known as oblique surfaces. To show an oblique  surface as a true shape, a secondary auxiliary view is necessary. A secondary auxiliary view is projected from  a primary auxiliary view to properly display an oblique surface. A viewing plane line and identifying view label "
+                },
+                {
+                    "12.6 Partially Enlarged Views": "Figure 12-5. A secondary auxiliary view displays an oblique surface in its true shape form  12.6 Partially Enlarged Views  When smaller details of a drawing are too small to easily be dimensioned, just that portion of the drawing may  be increased to a larger scale. These partially enlarged or detailed views will be placed elsewhere on the print  and identified with the view letter. They will also have their own increased scale located beneath the view. This "
+                },
+                {
+                    "Learning Activities": "Figure 12-6. A partially enlarged view of a neck allows for a portion of the main view to be increased in scale for a clearer  view  Figure 12-7. A partially enlarged view allows for a portion of the main view to be increased in scale for a clearer view  Learning Activities  Exercise 12.3-1 \u2013 Surface Identification "
+                }
+            ]
+        },
+        {
+            "13. Assembly Prints": [
+                {
+                    "13.1 Introduction": "13. Assembly Prints  13.1 Introduction  Learning Objectives  \u2022  Identify assembly drawings "
+                },
+                {
+                    "13.2 Assembly Drawings": "13. Assembly Prints  13.1 Introduction  Learning Objectives  \u2022  Identify assembly drawings "
+                },
+                {
+                    "13.3 Exploded Assembly Drawings": "Figure 13-1. Assembly drawing  13.3 Exploded Assembly Drawings  An exploded assembly drawing illustrates the individual components of an assembly separated along an axis,  providing a clear view of how the parts of the assembly fit together. The components are displayed in a way  that they appear to be \u201cexploded\u201d away from their assembled position. This separation helps to visualize the "
+                },
+                {
+                    "13.4 Subassembly Drawings": "Figure 13-2. An exploded assembly drawing provides a view of the  assembly components  13.4 Subassembly Drawings  Subassembly drawings concentrate on a defined set of components within the larger assembly. They will  illustrate how the subassembly is pieced together and its role in the complete assembly. These illustrations "
+                },
+                {
+                    "13.5 Parts List": "13.5 Parts List  An assembly drawing parts list, often referred to as a Bill of Materials (BOM) or parts schedule, is a  comprehensive list that accompanies an assembly drawing. It details all the components, materials, and parts  required to construct the assembly. See an example in Figure 13-4.  Figure 13-4. An assembly parts list identifies the components of an assembly "
+                },
+                {
+                    "Learning Activities": "13.5 Parts List  An assembly drawing parts list, often referred to as a Bill of Materials (BOM) or parts schedule, is a  comprehensive list that accompanies an assembly drawing. It details all the components, materials, and parts  required to construct the assembly. See an example in Figure 13-4.  Figure 13-4. An assembly parts list identifies the components of an assembly "
+                }
+            ]
+        },
+        {
+            "14. Print Specifications": [
+                {
+                    "14.1 Introduction": "14. Print Specifications  14.1 Introduction  Learning Objectives  \u2022  Select material for layout "
+                },
+                {
+                    "14.2 Layout Fluid": "14. Print Specifications  14.1 Introduction  Learning Objectives  \u2022  Select material for layout "
+                },
+                {
+                    "14.3 Scribing Lines": "Figure 14-1. Layout fluid applied to a part  surface  14.3 Scribing Lines  Lines are often created using scribers, along with a straight edge such as a combination square. A scriber is a  sharp, fine-pointed tool used to create an accurate straight line on the laid-out surface. The scriber is best used "
+                },
+                {
+                    "14.4 Scribing Angles": "Figure 14-5. The surface gage is set to a height measurement for  scribing  14.4 Scribing Angles  Angles can be scribed using a combination square protractor or a plain protractor, also called a plate protractor.  A protractor can be used to both measure angles and locked at an angular position to the nearest degree to be "
+                },
+                {
+                    "14.5 Scribing Arcs": "to set an accurate angle. To calculate the height of the stacked blocks needed, multiply the sine of the angle  by the length of the sine bar. In Figure 14-7, a sine bar is set to an angle on a surface plate to scribe an accurate  angular line with a height gage.  Figure 14-7. The sine bar is used to scribe an angular line accurately  14.5 Scribing Arcs "
+                },
+                {
+                    "Learning Activities": "To scribe, one point of the divider is held in the arc\u2019s center point, and the other point is pulled to create the  scribed arc, as illustrated in Figure 14-10.  Figure 14-10. A spring divider is used to create a scribed arc  Learning Activities  Exercise 14.5-1 "
+                }
+            ]
+        },
+        {
+            "Printable Learning Activities by Chapter": [
+                {
+                    "Chapter 1: Drawing v. Prints": "Printable Learning Activities by Chapter  Chapter 1: Drawing v. Prints  1. What two categories can the manufacturing process be condensed into?  a. Design phase and production phase  b. Sketching phase and assembly phase "
+                },
+                {
+                    "Chapter 2: Views of an Object": "c. It refers to the chemical reaction that turns exposed areas white  d. All of the above  Answers:  1. a) Design phase and production phase  2. a) To generate essential documentation for product fabrication "
+                },
+                {
+                    "Chapter 3: Types of Lines": "Chapter 3: Types of Lines  Line Quiz 1  \u00a0 Directions: Using the images below, identify the line type being used below. NOTE: Some lines will  be identified more than once. "
+                },
+                {
+                    "Chapter 4: Objects in Different Views": "Centerline  Chain line  Cutting-plane line  Dimension line  Extension line "
+                },
+                {
+                    "Chapter 5: Dimensioning Systems": "Chapter 5: Dimensioning Systems  Exercise 5.2-1  \u00a0 Directions: Calculate the dimensions for letters A through J using the support block below.  214  |  Printable Learning Activities by Chapter"
+                },
+                {
+                    "Chapter 6: Print Dimensions": "C. _________________________\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0G. _________________________\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 K. _________________________  D. _________________________\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0H. _________________________\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 L. _________________________  1. For the slot labeled \u201cI\u201d on the front view, why does the right hidden line not appear on the top  view? _________________________  2. Which system of measurement is being used (decimal, fractional, metric)? "
+                },
+                {
+                    "Chapter 7: Title Blocks": "Chapter 7: Title Blocks  Exercise 7.4-1  \u00a0 Directions: Refer to the shaft project to answer the following questions.  1. "
+                },
+                {
+                    "Chapter 8: Tolerance on Dimensions": "12.  What revision level is the drawing? _________________________  Calculate the following dimensions along with their accumulated tolerances.  A. ________________________________________  B. ________________________________________ "
+                },
+                {
+                    "Chapter 9: Print Symbols and Notes": "3.  What type of tolerance is applied to the .750 dimensions? ________________________  4.  What type of tolerance is applied to the hole spacing on the front view? _____________  5. "
+                },
+                {
+                    "Chapter 10: Machining Details": "3.  How many separate datums are identified? ________________  4.  How many pieces are required? ________________  5. "
+                },
+                {
+                    "Chapter 11 \u2013 Section Views": "Chapter 11 \u2013 Section Views  Exercise 11.8-1  \u00a0 Directions: Answer the following questions for the spindle hub drawing.  260  |  Printable Learning Activities by Chapter"
+                },
+                {
+                    "Chapter 12 \u2013 Auxiliary Views": "I. MAX____________MIN____________  \u00a0 Chapter 12 \u2013 Auxiliary Views  Exercise 12.3-1  \u00a0"
+                },
+                {
+                    "Chapter 13 \u2013 Assembly Prints": "1.  What type of material is used for the seal pin? ________________  2.  What type of view are details B and C? ________________  3. "
+                },
+                {
+                    "Chapter 14 \u2013 Print Specifications": "Chapter 14 \u2013 Print Specifications  Exercise 14.5-1  \u00a0 Directions: Layout and scribe this workpiece according to the print.  Printable Learning Activities by Chapter  |  275"
+                }
+            ]
+        },
+        {
+            "Learning Activities - Solutions": [
+                {
+                    "Chapter 1: Drawing vs. Prints": "Learning Activities - Solutions  Chapter 1: Drawing vs. Prints  Exercise 1.8  1. a) Desing phase and production phase  2. a) To generate essential documentation for product fabrication "
+                },
+                {
+                    "Chapter 2: Views of an Object": "Learning Activities - Solutions  Chapter 1: Drawing vs. Prints  Exercise 1.8  1. a) Desing phase and production phase  2. a) To generate essential documentation for product fabrication "
+                },
+                {
+                    "Chapter 3: Types of Lines": "Surface Identification Quiz 2  Chapter 3: Types of Lines  Line Quiz 1  A. Viewing-plane line  B. Visible line "
+                },
+                {
+                    "Chapter 4: Objects in Different Views": "B. Hidden line  C. Extension Line  D. Centerline  E. Dimension line  F. Cutting-plane line "
+                },
+                {
+                    "Chapter 5: Dimensioning Systems": "Isometric Sketch 4  Isometric Sketch 5  Isometric Sketch 6  Chapter 5: Dimensioning Systems  Exercise 5.2-1 "
+                },
+                {
+                    "Chapter 6: Print Dimensions": "D.  E.  F.  G.  Exercise 5.3-3 "
+                },
+                {
+                    "Chapter 7: Title Blocks": "Exercise 6.6-2  A. 120  B. 90  C. 72  D. 50 "
+                },
+                {
+                    "Chapter 8: Tolerance and Dimensions": "C. 0.130  D. 0.255  E. 0.08  F. 0.776  G. 1.376 "
+                },
+                {
+                    "Chapter 9: Print Symbols and Notes": "3. Equal bilateral  4. Limit  5. Unequal bilateral  6.. 5002 +/- .0002  7. 1.496 "
+                },
+                {
+                    "Chapter 10: Machining Details": "Chapter 10: Machining Details  Exercise 10.10-1  1. .86  2. 1.27  3. .13 "
+                },
+                {
+                    "Chapter 11: Section Views": "9. 2.00-.50-.50 = 1.00  10. 5.85-.85-.92-1.77-.38-.25-1.00 = 0.68  11. \u00b1.07  12. .92-.25 = 0.67  13. 2.00-.063-.063 =1.874 "
+                },
+                {
+                    "Chapter 12: Auxiliary Views": "Chapter 12: Auxiliary Views  Exercise 12.3-1 Surface Identification  \u00a0 Learning Activities - Solutions  |  305 "
+                },
+                {
+                    "Chapter 13: Assembly Prints": "Chapter 13: Assembly Prints  Exercise 13.5-1  1. B  2. 6  3. SHCS 0.5-13x2x2 "
+                },
+                {
+                    "Chapter 14: Print Specifications": "Chapter 13: Assembly Prints  Exercise 13.5-1  1. B  2. 6  3. SHCS 0.5-13x2x2 "
+                }
+            ]
+        },
+        {
+            "Abbreviations and Acronyms Glossary": [
+                {
+                    "A": "Abbreviations and Acronyms Glossary  A  ADJ: Adjustable  AISC: American Institute of Steel Construction  AIS: American and Steel Institute "
+                },
+                {
+                    "B": "Abbreviations and Acronyms Glossary  A  ADJ: Adjustable  AISC: American Institute of Steel Construction  AIS: American and Steel Institute "
+                },
+                {
+                    "C": "Abbreviations and Acronyms Glossary  A  ADJ: Adjustable  AISC: American Institute of Steel Construction  AIS: American and Steel Institute "
+                },
+                {
+                    "D": "Abbreviations and Acronyms Glossary  A  ADJ: Adjustable  AISC: American Institute of Steel Construction  AIS: American and Steel Institute "
+                },
+                {
+                    "F": "DR: Drill  DWG: Drawing  F  FAO: Finish All Over  FIN: Finish "
+                },
+                {
+                    "G": "DR: Drill  DWG: Drawing  F  FAO: Finish All Over  FIN: Finish "
+                },
+                {
+                    "H": "DR: Drill  DWG: Drawing  F  FAO: Finish All Over  FIN: Finish "
+                },
+                {
+                    "I": "DR: Drill  DWG: Drawing  F  FAO: Finish All Over  FIN: Finish "
+                },
+                {
+                    "M": "DR: Drill  DWG: Drawing  F  FAO: Finish All Over  FIN: Finish "
+                },
+                {
+                    "N": "N  NTS: Not to Scale  O  OD: Outer Diameter  OPP: Opposite "
+                },
+                {
+                    "O": "N  NTS: Not to Scale  O  OD: Outer Diameter  OPP: Opposite "
+                },
+                {
+                    "P": "N  NTS: Not to Scale  O  OD: Outer Diameter  OPP: Opposite "
+                },
+                {
+                    "R": "N  NTS: Not to Scale  O  OD: Outer Diameter  OPP: Opposite "
+                },
+                {
+                    "S": "N  NTS: Not to Scale  O  OD: Outer Diameter  OPP: Opposite "
+                },
+                {
+                    "T": "N  NTS: Not to Scale  O  OD: Outer Diameter  OPP: Opposite "
+                },
+                {
+                    "U": "U  UNC: Unified National Coarse  UNEF: Unified National Extra Fine  UNF: Unified National Fine  Abbreviations and Acronyms Glossary  |  313"
+                }
+            ]
+        },
+        {
+            "Glossary": [
+                {
+                    "0-9": "Glossary  0-9  3D Printer: A machine allowing the creation of a physical object from a digital model.  A  Allowance: The minimum clearance (or maximum interference) of two parts. "
+                },
+                {
+                    "A": "Glossary  0-9  3D Printer: A machine allowing the creation of a physical object from a digital model.  A  Allowance: The minimum clearance (or maximum interference) of two parts. "
+                },
+                {
+                    "B": "Glossary  0-9  3D Printer: A machine allowing the creation of a physical object from a digital model.  A  Allowance: The minimum clearance (or maximum interference) of two parts. "
+                },
+                {
+                    "C": "Glossary  0-9  3D Printer: A machine allowing the creation of a physical object from a digital model.  A  Allowance: The minimum clearance (or maximum interference) of two parts. "
+                },
+                {
+                    "D": "Core: A part of a mold used to create interior shapes of the casting.  Contour: The overall outline or shape of an object.  Counterbore: A cylindrical enlargement at the end of a hole for a fastener head to sit flush.  Countersink: A conical depression at the end of a hole for a screw head to sit below the surface.  CNC (Computer Numerical Control) machine: A machine using pre-programmed software to control the "
+                },
+                {
+                    "E": "Core: A part of a mold used to create interior shapes of the casting.  Contour: The overall outline or shape of an object.  Counterbore: A cylindrical enlargement at the end of a hole for a fastener head to sit flush.  Countersink: A conical depression at the end of a hole for a screw head to sit below the surface.  CNC (Computer Numerical Control) machine: A machine using pre-programmed software to control the "
+                },
+                {
+                    "F": "Core: A part of a mold used to create interior shapes of the casting.  Contour: The overall outline or shape of an object.  Counterbore: A cylindrical enlargement at the end of a hole for a fastener head to sit flush.  Countersink: A conical depression at the end of a hole for a screw head to sit below the surface.  CNC (Computer Numerical Control) machine: A machine using pre-programmed software to control the "
+                },
+                {
+                    "G": "Core: A part of a mold used to create interior shapes of the casting.  Contour: The overall outline or shape of an object.  Counterbore: A cylindrical enlargement at the end of a hole for a fastener head to sit flush.  Countersink: A conical depression at the end of a hole for a screw head to sit below the surface.  CNC (Computer Numerical Control) machine: A machine using pre-programmed software to control the "
+                },
+                {
+                    "H": "Gusset: An angled piece placed between two joined pieces to provide additional strength.  H  Hidden Line: A dashed line representing features not visible from the current viewing angle.  Hole: A circular opening through a material.  Hole Callout: Specifies the size, location, and other relevant information for a hole. "
+                },
+                {
+                    "I": "Gusset: An angled piece placed between two joined pieces to provide additional strength.  H  Hidden Line: A dashed line representing features not visible from the current viewing angle.  Hole: A circular opening through a material.  Hole Callout: Specifies the size, location, and other relevant information for a hole. "
+                },
+                {
+                    "L": "Gusset: An angled piece placed between two joined pieces to provide additional strength.  H  Hidden Line: A dashed line representing features not visible from the current viewing angle.  Hole: A circular opening through a material.  Hole Callout: Specifies the size, location, and other relevant information for a hole. "
+                },
+                {
+                    "M": "Gusset: An angled piece placed between two joined pieces to provide additional strength.  H  Hidden Line: A dashed line representing features not visible from the current viewing angle.  Hole: A circular opening through a material.  Hole Callout: Specifies the size, location, and other relevant information for a hole. "
+                },
+                {
+                    "N": "N  Nominal Size: The basic size of a component, not necessarily the exact manufactured size.  O  Oblique drawing: a method of drawing that shows three sides of an object by using lines of sight at an angle to  the plane of projection. "
+                },
+                {
+                    "O": "N  Nominal Size: The basic size of a component, not necessarily the exact manufactured size.  O  Oblique drawing: a method of drawing that shows three sides of an object by using lines of sight at an angle to  the plane of projection. "
+                },
+                {
+                    "P": "N  Nominal Size: The basic size of a component, not necessarily the exact manufactured size.  O  Oblique drawing: a method of drawing that shows three sides of an object by using lines of sight at an angle to  the plane of projection. "
+                },
+                {
+                    "R": "N  Nominal Size: The basic size of a component, not necessarily the exact manufactured size.  O  Oblique drawing: a method of drawing that shows three sides of an object by using lines of sight at an angle to  the plane of projection. "
+                },
+                {
+                    "S": "N  Nominal Size: The basic size of a component, not necessarily the exact manufactured size.  O  Oblique drawing: a method of drawing that shows three sides of an object by using lines of sight at an angle to  the plane of projection. "
+                },
+                {
+                    "T": "Section Line: Thin parallel lines at regular intervals indicating material that has been cut through by the  cutting-plane line, often placed at a 45 degree angle.  Sectional View Types: Different types of sectional views (full, half, offset) depending on the information  needed.  Section View: A view of an object showing its internal details by cutting through it along an imaginary plane. "
+                },
+                {
+                    "U": "Section Line: Thin parallel lines at regular intervals indicating material that has been cut through by the  cutting-plane line, often placed at a 45 degree angle.  Sectional View Types: Different types of sectional views (full, half, offset) depending on the information  needed.  Section View: A view of an object showing its internal details by cutting through it along an imaginary plane. "
+                },
+                {
+                    "V": "Section Line: Thin parallel lines at regular intervals indicating material that has been cut through by the  cutting-plane line, often placed at a 45 degree angle.  Sectional View Types: Different types of sectional views (full, half, offset) depending on the information  needed.  Section View: A view of an object showing its internal details by cutting through it along an imaginary plane. "
+                },
+                {
+                    "W": "W  Weld Symbol: A symbol on a blueprint specifying the type and details of a weld.  Weld Zone: The area where two pieces of metal are joined by welding.  Glossary  |  319 "
+                }
+            ]
+        }
+    ]
+}

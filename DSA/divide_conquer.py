@@ -100,6 +100,7 @@ def inversions(l: list[int]) -> int:
     total_count = split_count + left_count + right_count
     return total_count, combined
 
+
 print(inversions([1,3,2,4]))
 print(inversions([5,4,6,1,2,3]))
 
