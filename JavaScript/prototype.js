@@ -1,6 +1,7 @@
 let animal = {
     eats: true
 };
+
 let rabbit = {
     jumps: true
 };
@@ -54,20 +55,20 @@ admin.fullName = "Vikas Srivastava";
 console.log(admin.fullName);
 console.log(user.fullName);
 
-let anima = {
+let animalNew = {
     jumps: null
 };
 
 let rab = {
-    __proto__: anima,
+    __proto__: animalNew,
     jumps: true
 };
 
-console.log(rab.jumps);
-delete rab.jumps;
-console.log(rab.jumps);
-delete anima.jumps;
-console.log(rab.jumps);
+// console.log(rab.jumps);
+// delete rab.jumps;
+// console.log(rab.jumps);
+// delete anima.jumps;
+// console.log(rab.jumps);
 
 
 let head = {
@@ -108,34 +109,11 @@ rabbit1.eat();
 console.log(animal1.full);
 console.log(rabbit1.full);
 
-let hamster = {
-  stomach: [],
-
-  eat(food) {
-    this.stomach.push(food);
-  }
-};
-
-let speedy = {
-  __proto__: hamster
-};
-
-let lazy = {
-  __proto__: hamster
-};
-
-// This one found the food
-speedy.eat("apple");
-console.log( speedy.stomach ); // apple
-
-// This one also has it, why? fix please.
-console.log( lazy.stomach ); // apple
-
 // let hamster = {
+//   stomach: [],
 
 //   eat(food) {
-//     if (this.stomach) stomach.push(food)
-//     else this.stomach = [food]
+//     this.stomach.push(food);
 //   }
 // };
 
@@ -153,6 +131,29 @@ console.log( lazy.stomach ); // apple
 
 // // This one also has it, why? fix please.
 // console.log( lazy.stomach ); // apple
+
+let hamster = {
+
+  eat(food) {
+    if (this.stomach) this.stomach.push(food)
+    else this.stomach = [food]
+  }
+};
+
+let speedy = {
+  __proto__: hamster
+};
+
+let lazy = {
+  __proto__: hamster
+};
+
+// This one found the food
+speedy.eat("apple");
+console.log( speedy.stomach ); // apple
+
+// This one also has it, why? fix please.
+console.log( lazy.stomach ); 
 
 
 let animal3 = {
