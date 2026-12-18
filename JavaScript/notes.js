@@ -2,6 +2,8 @@
 let aPlus = /A\+/; // + is a regex operator and we want to match with + as character
 console.log(aPlus.test("I scored an A+ in Math.")); // true
 console.log(/[0-9]/.test("I got a 90 in Math.")); // true
+console.log(aPlus.test("I got an A- in Math."));
+
 
 // Match negation
 // w: Word character including a-z, A-Z, 0-9
@@ -9,6 +11,7 @@ console.log(/\W/.test("12345")); // false
 console.log(/\W/.test("12@45")); // true
 console.log(/\W/.test("hello")); // false
 console.log(/\D/.test("12345")); // false
+console.log(/\D/.test("1234d56")); 
 
 /*
 + One or more
@@ -18,11 +21,15 @@ console.log(/\D/.test("12345")); // false
 
 console.log(/\d+/.test("123")); // true
 console.log(/\d*/.test("hello")); // true
-console.log(/neighbou?r/.test("neighbour"));// true (also neighbor)
+console.log(/neighbou?r/.test("neighbour"));// true 
+console.log(/neighbou?r/.test("neighnor")); // true 
 
 // Matches and Subgroups
 let match = /\d+/.exec("He scored a 100") // 100
 let domain = /@.*/.exec("vikas@gmail.com") // @gmail.com
+let username = /\w+/.exec("vikas@gmail.com");
+
+console.log(username)
 console.log(match); // .index gives the index of match
 console.log(domain);
 
@@ -31,7 +38,6 @@ console.log(/'[^']*'/.exec("She said: 'I am going!'"));
 // Replace, ReplaceAll (String methods)
 console.log("papa".replace("p", "m")); // mapa
 console.log("papa".replaceAll("p", "m")); // mama
-
 
 // SLICE
 let arr = [1,2,3]
@@ -95,8 +101,11 @@ function multiplier(factor) {
 }
 
 let twice = multiplier(2);
-console.log(twice(10));
-console.log(twice(5));
+console.log(twice(10)); // 20
+console.log(twice(5)); // 20
+
+let thrice = multiplier(3);
+console.log(thrice(3)); // 9
 
 
 // Recursion 
@@ -109,7 +118,7 @@ console.log("Power of 2 to 3: ", power(2,3));
 
 // Check evenness using recursion
 function isEven(num) {
-    if  (num < 0) return '??'
+    if  (num < 0) return '??, You think this is a joke??'
     else if (num === 1) return false 
     else if (num === 0) return true
 
@@ -186,7 +195,7 @@ console.log(toDoList);
 
 
 function canYouSpotTheProblem() {
-    // "use strict";
+    "use strict";
     for (counteR = 0; counteR <10; counteR++) {
         console.log(counteR);
     }
